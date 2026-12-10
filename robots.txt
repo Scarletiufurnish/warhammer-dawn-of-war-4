@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scarletiufurnish.github.io/warhammer-dawn-of-war-4/sitemap.xml
